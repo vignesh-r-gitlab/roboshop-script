@@ -31,7 +31,7 @@ do
             --query 'Reservations[].Instances[].PrivateIpAddress' \
             --output text
         )
-        RECORD_NAME="$DOMAIN_NAME" #dasaradh.online
+        RECORD_NAME="$instance.$DOMAIN_NAME" #dasaradh.online
     fi
 
     echo "IP Address: $IP"
